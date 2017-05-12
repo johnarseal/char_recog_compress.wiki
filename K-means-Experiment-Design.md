@@ -1,4 +1,4 @@
-| Layers        | Size(prun-varint) |Accu(prun-varint)|Accu(prunnobias-varint-)|
+| Layers        | Size(prun-varint) |Accu(prun-varint)|Accu(prunnobias-varint)|
 | ------------- |:-----------------:|:---------------:|:-------------:|
 | re_fc8_128img |     6.3M          | 0.7178          |    0.7462     |
 | fc6_128img    |     3.5M          | 0.7357          |    0.7561     |
